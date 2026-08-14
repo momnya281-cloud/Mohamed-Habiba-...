@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>محمد & حبيبة | دعوة زفاف</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Amiri:wght@400;700&display=swap');
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Cairo,Arial,sans-serif;background:#17120f;color:#fff}
+body{overflow-x:hidden}
+.page{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 14px;
+background:
+radial-gradient(circle at 20% 20%,rgba(220,180,100,.18),transparent 30%),
+radial-gradient(circle at 80% 70%,rgba(255,220,150,.12),transparent 28%),
+linear-gradient(145deg,#0f0c0a,#2a1d15 50%,#100d0b)}
+.card{width:min(560px,100%);min-height:calc(100vh - 48px);position:relative;overflow:hidden;border:1px solid rgba(236,204,145,.45);
+border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(0,0,0,.25));
+box-shadow:0 30px 90px rgba(0,0,0,.55);padding:28px 22px 30px;text-align:center}
+.glow{position:absolute;width:240px;height:240px;border-radius:50%;background:rgba(232,194,125,.12);filter:blur(35px);top:-90px;left:-70px}
+.small{font-size:13px;letter-spacing:2px;color:#e9cf9b}
+h1{font-family:Amiri,serif;font-size:58px;line-height:1.1;margin:10px 0 2px;color:#f5dfb0;text-shadow:0 5px 25px #000}
+.and{font-family:Amiri,serif;font-size:30px;color:#fff;margin:0}
+.ayah{font-family:Amiri,serif;font-size:21px;line-height:2;margin:22px auto;max-width:510px;color:#f8ead0}
+.photo{width:100%;aspect-ratio:4/3;border-radius:22px;overflow:hidden;border:1px solid rgba(236,204,145,.45);
+background:linear-gradient(135deg,#3a2b20,#16110e);display:flex;align-items:center;justify-content:center;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .placeholder{padding:25px;color:#ddc79d;line-height:1.9}
+.details{display:grid;gap:10px;margin:22px 0}
+.detail{padding:13px 14px;border:1px solid rgba(236,204,145,.25);border-radius:16px;background:rgba(255,255,255,.045)}
+.detail b{display:block;color:#efd49f;font-size:13px;margin-bottom:3px}
+.detail span{font-size:16px}
+.buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+a.btn,button{border:0;border-radius:15px;padding:13px 12px;text-decoration:none;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.primary{background:#e6c583;color:#21170f}
+.secondary{background:transparent;color:#f4dfb5;border:1px solid rgba(236,204,145,.45)!important}
+.section{margin-top:28px;padding-top:22px;border-top:1px solid rgba(236,204,145,.2)}
+.section h2{font-family:Amiri,serif;color:#efd49f;font-size:28px;margin:0 0 5px}
+.section p{font-size:13px;color:#ddd0bc}
+input,textarea{width:100%;margin-top:9px;border-radius:13px;border:1px solid rgba(236,204,145,.3);background:rgba(0,0,0,.22);color:#fff;padding:13px;font-family:inherit;outline:none}
+textarea{min-height:105px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#aaa}
+.send{width:100%;margin-top:10px;background:#e6c583;color:#21170f}
+.note{font-size:11px;color:#a99c8b;margin-top:13px;line-height:1.7}
+.fade{animation:fade 1.2s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.float{animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(max-width:430px){h1{font-size:48px}.ayah{font-size:19px}.buttons{grid-template-columns:1fr}.card{padding:24px 16px}}
+
+/* Romantic entrance */
+.intro{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;
+background:radial-gradient(circle at 50% 35%,#3b2a1d,#0c0907 70%);transition:opacity .9s ease,visibility .9s ease}
+.intro.hide{opacity:0;visibility:hidden;pointer-events:none}
+.intro-box{text-align:center;padding:30px;animation:introIn 1.5s ease both}
+.intro-ring{font-size:54px;animation:ringPulse 1.8s ease-in-out infinite}
+.intro-title{font-family:Amiri,serif;color:#f5dfb0;font-size:42px;margin:8px 0}
+.intro-sub{color:#d9c7aa;font-size:14px;margin-bottom:20px}
+.open-btn{border:1px solid rgba(236,204,145,.55);background:#e6c583;color:#21170f;border-radius:18px;
+padding:14px 34px;font-family:inherit;font-weight:700;font-size:15px;box-shadow:0 8px 30px rgba(0,0,0,.35);cursor:pointer}
+@keyframes introIn{from{opacity:0;transform:scale(.92) translateY(15px)}to{opacity:1;transform:none}}
+@keyframes ringPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+.reveal{opacity:0;transform:translateY(24px)}
+body.opened .reveal{animation:revealUp .9s ease forwards}
+body.opened .r1{animation-delay:.15s}.opened .r2{animation-delay:.35s}.opened .r3{animation-delay:.55s}.opened .r4{animation-delay:.75s}
+@keyframes revealUp{to{opacity:1;transform:none}}
+.music-toggle{position:fixed;left:16px;bottom:16px;z-index:15;width:45px;height:45px;border-radius:50%;
+border:1px solid rgba(236,204,145,.45);background:rgba(20,14,10,.78);color:#efd49f;cursor:pointer;font-size:18px}
+
+</style>
+</head>
+<body>
+<div class="intro" id="intro">
+  <div class="intro-box">
+    <div class="intro-ring">💍</div>
+    <div class="intro-title">محمد & حبيبة</div>
+    <div class="intro-sub">دعوتكم أجمل بحضوركم 🤍</div>
+    <button class="open-btn" id="openInvite">افتحي الدعوة ✨</button>
+  </div>
+</div>
+
+<main class="page">
+<section class="card fade">
+<div class="glow"></div>
+<div class="small reveal r1">بِسْمِ اللهِ الرَّحْمَنِ الرَّحِيمِ</div>
+<div class="small" style="margin-top:16px">بكل الحب والسعادة</div>
+<h1 class="reveal r2">محمد & حبيبة</h1>
+<div class="and">♥</div>
+
+<div class="ayah reveal r3">
+وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا
+وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+</div>
+
+<div class="photo float">
+  <div class="placeholder">
+    <strong>صورة محمد وحبيبة</strong><br>
+    افتحي الملف من الموبايل واضغطي على الزر بالأسفل لإضافة الصورة من جهازك.
+  </div>
+</div>
+
+<div class="details reveal r4">
+  <div class="detail"><b>التاريخ</b><span>السبت • 14 نوفمبر 2026</span></div>
+  <div class="detail"><b>الساعة</b><span>7:00 مساءً</span></div>
+  <div class="detail"><b>المكان</b><span>قاعة ألف ليلة وليلة<br>دار الأسلحة والذخيرة – صلاح سالم</span></div>
+</div>
+
+<div class="buttons">
+  <a class="btn primary" href="https://maps.app.goo.gl/TaShFuYMot5P8WwZ6" target="_blank" rel="noopener">📍 فتح اللوكيشن</a>
+  <button class="btn secondary" onclick="document.getElementById('photoInput').click()">🖼️ إضافة الصورة</button>
+</div>
+<input id="photoInput" type="file" accept="image/*" style="display:none">
+
+<div class="section">
+<h2>وجودكم يسعدنا 🤍</h2>
+<p>اكتبوا اسمكم ورسالتكم الجميلة للعروسين، وستصلنا مباشرة على واتساب.</p>
+<input id="guestName" placeholder="الاسم">
+<textarea id="guestMessage" placeholder="اكتب رسالتك هنا..."></textarea>
+<button class="send" onclick="sendMessage()">إرسال الرسالة على واتساب 💌</button>
+<div class="note">سيتم فتح واتساب برسالة جاهزة، ويمكنك إرسالها مباشرة.</div>
+</div>
+</section>
+</main>
+
+<button class="music-toggle" id="musicToggle" aria-label="تشغيل الموسيقى">♫</button>
+<script>
+
+let audioCtx = null, master = null, musicTimer = null, musicOn = false;
+const melody = [
+  [261.63,0.00],[329.63,0.35],[392.00,0.70],[329.63,1.05],
+  [293.66,1.40],[349.23,1.75],[440.00,2.10],[349.23,2.45],
+  [261.63,2.80],[329.63,3.15],[392.00,3.50],[523.25,3.85]
+];
+
+function startMusic(){
+  if(musicOn) return;
+  audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  master = audioCtx.createGain();
+  master.gain.value = 0.055;
+  master.connect(audioCtx.destination);
+  musicOn = true;
+  let start = audioCtx.currentTime + 0.05;
+  melody.forEach(([freq,t]) => {
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'sine';
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.0001, start+t);
+    gain.gain.exponentialRampToValueAtTime(0.10, start+t+0.035);
+    gain.gain.exponentialRampToValueAtTime(0.0001, start+t+0.55);
+    osc.connect(gain); gain.connect(master);
+    osc.start(start+t); osc.stop(start+t+0.6);
+  });
+  musicTimer = setTimeout(() => { musicOn=false; startMusic(); }, 5000);
+  document.getElementById('musicToggle').textContent='♫';
+}
+
+function stopMusic(){
+  if(!audioCtx) return;
+  clearTimeout(musicTimer);
+  master.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime+0.25);
+  setTimeout(()=>{try{audioCtx.close()}catch(e){}},300);
+  musicOn=false;
+  document.getElementById('musicToggle').textContent='🔇';
+}
+
+document.getElementById('openInvite').addEventListener('click', ()=>{
+  document.body.classList.add('opened');
+  document.getElementById('intro').classList.add('hide');
+  startMusic();
+});
+document.getElementById('musicToggle').addEventListener('click', ()=>{
+  musicOn ? stopMusic() : startMusic();
+});
+
+const input = document.getElementById('photoInput');
+input.addEventListener('change', function(){
+  const file = this.files && this.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    const box = document.querySelector('.photo');
+    box.innerHTML = '<img alt="محمد وحبيبة" src="'+e.target.result+'">';
+  };
+  reader.readAsDataURL(file);
+});
+
+function sendMessage(){
+  const name = document.getElementById('guestName').value.trim();
+  const msg = document.getElementById('guestMessage').value.trim();
+  if(!name && !msg){
+    alert('من فضلك اكتبي الاسم أو الرسالة أولاً 🤍');
+    return;
+  }
+  const text =
+    '💍 دعوة محمد وحبيبة%0A%0A' +
+    'الاسم: ' + encodeURIComponent(name || 'غير مكتوب') + '%0A' +
+    'الرسالة: ' + encodeURIComponent(msg || 'بدون رسالة');
+  window.open('https://wa.me/201014495848?text=' + text, '_blank');
+}
+</script>
+</body>
+</html>
